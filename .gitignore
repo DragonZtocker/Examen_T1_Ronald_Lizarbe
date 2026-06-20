@@ -1,0 +1,16 @@
+# .NET
+**/bin/
+**/obj/
+**/.vs/
+*.user
+
+# Java / Maven
+**/target/
+
+# Node / React
+**/node_modules/
+**/dist/
+
+# Varios
+.DS_Store
+*.log
