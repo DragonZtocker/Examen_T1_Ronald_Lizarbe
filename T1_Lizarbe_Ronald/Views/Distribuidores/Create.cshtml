@@ -1,0 +1,48 @@
+@model T1_Lizarbe_Ronald.Models.Distribuidor
+
+@{
+    ViewData["Title"] = "Nuevo Distribuidor";
+}
+
+<h1>Nuevo Distribuidor</h1>
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="mb-3">
+                <label asp-for="NombreDistribuidor" class="form-label"></label>
+                <input asp-for="NombreDistribuidor" class="form-control" />
+                <span asp-validation-for="NombreDistribuidor" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="RazonSocial" class="form-label"></label>
+                <input asp-for="RazonSocial" class="form-control" />
+                <span asp-validation-for="RazonSocial" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Telefono" class="form-label"></label>
+                <input asp-for="Telefono" class="form-control" />
+                <span asp-validation-for="Telefono" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="AnioInicioOperacion" class="form-label"></label>
+                <input asp-for="AnioInicioOperacion" class="form-control" />
+                <span asp-validation-for="AnioInicioOperacion" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Contacto" class="form-label"></label>
+                <input asp-for="Contacto" class="form-control" />
+                <span asp-validation-for="Contacto" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+                <a asp-action="Index" class="btn btn-secondary">Volver al listado</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,46 @@
+@model IEnumerable<T1_Lizarbe_Ronald.Models.Distribuidor>
+
+@{
+    ViewData["Title"] = "Distribuidores";
+}
+
+<h1>Distribuidores</h1>
+
+@if (TempData["Mensaje"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensaje"]</div>
+}
+
+<p>
+    <a class="btn btn-primary" asp-action="Create">Nuevo Distribuidor</a>
+</p>
+
+<table class="table table-striped table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.NombreDistribuidor)</th>
+            <th>@Html.DisplayNameFor(model => model.RazonSocial)</th>
+            <th>@Html.DisplayNameFor(model => model.Telefono)</th>
+            <th>@Html.DisplayNameFor(model => model.AnioInicioOperacion)</th>
+            <th>@Html.DisplayNameFor(model => model.Contacto)</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.NombreDistribuidor)</td>
+                <td>@Html.DisplayFor(modelItem => item.RazonSocial)</td>
+                <td>@Html.DisplayFor(modelItem => item.Telefono)</td>
+                <td>@Html.DisplayFor(modelItem => item.AnioInicioOperacion)</td>
+                <td>@Html.DisplayFor(modelItem => item.Contacto)</td>
+                <td>
+                    <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@item.Id">Editar</a>
+                    <a class="btn btn-sm btn-info" asp-action="Details" asp-route-id="@item.Id">Detalles</a>
+                    <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@item.Id">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

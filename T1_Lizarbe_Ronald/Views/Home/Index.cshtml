@@ -1,0 +1,48 @@
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center p-4 mb-4 bg-light rounded-3 border">
+    <h1 class="display-5 fw-bold">T1_Lizarbe_Ronald</h1>
+    <p class="lead">Examen T1 - Desarrollo de Aplicaciones con Software (DAS)</p>
+    <p>Aplicación ASP.NET MVC Core con CRUD de Distribuidor (SQL Server) y secciones informativas.</p>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-3">
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">CRUD Distribuidores</h5>
+                <p class="card-text">Registrar, listar, editar y eliminar distribuidores con validaciones.</p>
+                <a class="btn btn-primary" asp-controller="Distribuidores" asp-action="Index">Ingresar</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Distribuidores en el Perú</h5>
+                <p class="card-text">Empresas distribuidoras reconocidas del Perú.</p>
+                <a class="btn btn-outline-primary" asp-controller="Informacion" asp-action="Peru">Ver pestaña</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Distribuidores en el Mundo</h5>
+                <p class="card-text">Gigantes globales de la distribución y logística.</p>
+                <a class="btn btn-outline-primary" asp-controller="Informacion" asp-action="Mundo">Ver pestaña</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card h-100 text-center shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">Distribuidoras Tecnológicas</h5>
+                <p class="card-text">Mayoristas líderes del canal de Tecnología.</p>
+                <a class="btn btn-outline-primary" asp-controller="Informacion" asp-action="Tecnologia">Ver pestaña</a>
+            </div>
+        </div>
+    </div>
+</div>
